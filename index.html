@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>PAC-MAN</h1>
+
+    <div id="hud">
+        <span>Puntuación: <span id="score">0</span></span>
+        <span>Vidas: <span id="lives">3</span></span>
+        <span>Récord: <span id="highScore">0</span></span>
+    </div>
+
+    <div id="startScreen">
+        <h1>🎮 PAC-MAN ONLINE</h1>
+
+        <input type="text" id="playerName" placeholder="Tu nombre" maxlength="15">
+
+        <button id="startBtn">ENTRAR A LA SALA</button>
+
+        <h2 id="playersCount">Jugadores conectados: 0</h2>
+
+        <div id="playersList"></div>
+
+        <h2 id="countdown"></h2>
+    </div>
+
+    <div id="playersList"></div>
+    <div id="globalRanking"></div>
+
+    <canvas id="gameCanvas" width="672" height="744"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js" defer></script>
+
+</body>
+</html>

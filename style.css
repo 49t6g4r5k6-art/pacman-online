@@ -1,0 +1,46 @@
+body{
+    background:black;
+    color:white;
+    text-align:center;
+    font-family:Arial,sans-serif;
+}
+
+h1{
+    color:yellow;
+}
+
+#hud{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+canvas{
+    background:black;
+    border:3px solid blue;
+    display:block;
+    margin:auto;
+}
+#startScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    z-index: 999;
+}
+
+#startBtn {
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
